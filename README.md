@@ -1,22 +1,33 @@
-# Composer-enabled Drupal template
+# 🌐 Drupal Website Deployment on Pantheon
 
-This is Pantheon's recommended starting point for forking new [Drupal](https://www.drupal.org/) upstreams
-that work with the Platform's Integrated Composer build process. It is also the
-Platform's standard Drupal 9 upstream.
+This repository contains our group project for deploying a **Drupal website** on [Pantheon](https://pantheon.io/).  
+The goal is to practice teamwork in a real-world web development workflow, focusing on **deployment, collaboration, and version control**.
 
-Unlike with earlier Pantheon upstreams, files such as Drupal Core that you are
-unlikely to adjust while building sites are not in the main branch of the 
-repository. Instead, they are referenced as dependencies that are installed by
-Composer.
+---
 
-For more information and detailed installation guides, please visit the
-Integrated Composer Pantheon documentation: https://pantheon.io/docs/integrated-composer
+## 🚀 Project Overview
 
-## Contributing
+- **CMS Used:** Drupal 10
+- **Hosting Platform:** Pantheon
+- **Version Control:** Git + GitHub
+- **Teamwork Goal:** Learn collaborative workflows for deploying a CMS project
 
-Contributions are welcome in the form of GitHub pull requests. However, the
-`pantheon-upstreams/drupal-composer-managed` repository is a mirror that does not
-directly accept pull requests.
+---
 
-Instead, to propose a change, please fork [pantheon-systems/drupal-composer-managed](https://github.com/pantheon-systems/drupal-composer-managed)
-and submit a PR to that repository.
+## 🛠️ Tech Stack
+
+- **Drupal** – Content Management System
+- **Pantheon** – Cloud hosting for Drupal/WordPress
+- **Git & GitHub** – Source control & collaboration
+- **Composer** – Dependency management
+
+---
+
+## 🔑 Setup & Deployment
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
+```
